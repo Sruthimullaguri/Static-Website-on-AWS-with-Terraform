@@ -1,8 +1,10 @@
 .terraform/
 terraform.tfstate
 terraform.tfstate.backup
+terraform.tfvars
 *.tfstate
 *.tfstate.*
 *.pem
 crash.log
 crash.*.log
+*.docx
